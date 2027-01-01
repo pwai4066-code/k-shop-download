@@ -1,0 +1,2 @@
+e71feb4ce1602f6e98c3e05e0a34c3ac7a69ba7e5d1c3ba11a9fcd54437d40fe  K_Shop_Setup_V1.10.1.exe
+49feefa06e63c68c0306b545c718da87cd30b4e61cc4c793e34fac3aa7bb0608  K_Shop_V1.10.1.apk
